@@ -4,7 +4,7 @@
 **Component:** Koivu Scheme  
 
 > Will Turner: The blade is folded steel. That's gold filigree laid into the handle. If I may -- <br>
-> Will Turner: (gently takes it and balances it on one finger) <br>
+> Will Turner: (gently takes the sword and balances it on one finger) <br>
 > Will Turner: Perfectly balanced. The tang is nearly the full width of the blade. <br>
 > Will Turner: (Flips the sword into the air, catches it cleanly by the hilt, and offers it back to Governor Swann with a slight bow.)
 
