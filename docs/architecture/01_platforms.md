@@ -9,7 +9,8 @@
 > (Scarlet promptly delivers a hard slap to Jack's face and walks away angrily.)<br>
 > Jack: I'm not sure I deserved that.<br>
 > (Immediately, another woman named Giselle steps up to him.)<br>
-> Giselle: Who are you?!<br>
+> Giselle: Who was she?!<br>
+> Jack: What?<br>
 > (Giselle slaps Jack hard across the opposite cheek and storms off.)<br>
 > Jack: I may have deserved that.
 
