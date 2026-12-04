@@ -4,10 +4,6 @@
 
 **Component:** `koivu-vesi`  
 
-> Pintel: "I'm gonna teach you to be a gentleman, and you're gonna teach me to be a pirate."<br>
-> Ragetti: "I don't want to be a pirate!"<br>
-> Pintel: "Too late."
-
 Vesi (Finnish *vesi*: "water") is the program that turns Pino IR into a target executable. It sits in the bootstrap chain, between a compiler that emits Pino and the machine code a user runs. Its job is narrow on purpose: everything that requires knowing the target lives here, and everything that requires knowing Scheme lives elsewhere.
 
 ---
