@@ -3,9 +3,9 @@
 **Status:** Architecture Blueprint  
 **Component:** Global
 
-> Capt. Jack Sparrow: Put it away, son. It's not worth you getting beat again.<br>
-> Will Turner: You ignored the rules of engagement. In a fair fight, I'd kill you.<br>
-> Capt. Jack Sparrow: That's not much incentive for me to fight fair, is it?
+> Capt. Jack Sparrow: (Amid sword duel, draws his pistol and aims it at Will)<br>
+> Will Turner: You cheated!<br>
+> Capt. Jack Sparrow: Pirate.
 
 Pino IR (Finnish *pino*: "stack") is a minimalist, S-expression-encoded stack machine intermediate representation used by Stage 1 (Koivu Seed) and Stage 2 (Koivu Sapling). It decouples the bootstrap pipeline from LLVM toolchains and from text-heavy SSA generation, and it gives both stages one fixed, mechanically checkable mapping to native machine code.
 
