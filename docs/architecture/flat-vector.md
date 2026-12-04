@@ -3,6 +3,11 @@
 **Status:** Architecture Blueprint  
 **Component:** Koivu Scheme  
 
+> Will Turner: The blade is folded steel. That's gold filigree laid into the handle. If I may -- <br>
+> Will Turner: (gently takes it and balances it on one finger) <br>
+> Will Turner: Perfectly balanced. The tang is nearly the full width of the blade. <br>
+> Will Turner: (Flips the sword into the air, catches it cleanly by the hilt, and offers it back to Governor Swann with a slight bow.)
+
 `flat-vector` is a built-in data type designed for use in lexing, parsing and code emiting [data-oriented algorithms](data_oriented_design.md). 
 Koivu Scheme Stage 3 compiler supports `flat-vector`. Stages 1 and 2 do not. 
 It exists for the frontends Stage 3 hosts rather than for Stage 3's own code, which does not use it ([Koivu Scheme](03_language.md), Purpose and Scope).
